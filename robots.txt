@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://palestranteparaprefeitura.com.br/sitemap.xml
