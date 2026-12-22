@@ -1104,7 +1104,7 @@ cite { font-style: italic; }
 .site-header .btn{white-space:nowrap}
 @media(min-width:901px){.hero__actions{max-width:23rem}}
 /* secoes fora da tela so sao montadas na primeira interacao (classe "inteiro", no script do head) */
-.js:not(.inteiro) main>.section[id]:not(#proposta){content-visibility:auto;contain-intrinsic-size:auto 1100px}
+.js:not(.inteiro) main>.section[id]:not(#proposta):not(#investimento){content-visibility:auto;contain-intrinsic-size:auto 1100px}
 /* tom e grao ja vem prontos nas imagens: evita filtro calculado na CPU */
 .hero__media img{filter:none}
 .hero::after{background-image:url("../img/grao.webp")}
