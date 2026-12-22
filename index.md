@@ -4,6 +4,7 @@ Palestra de inteligência artificial para servidores e gestores municipais, com 
 
 - Quatro blocos: 1) IA na rotina da repartição; 2) atendimento ao cidadão; 3) uso responsável; 4) o que vem nos próximos dois anos.
 - Palestrante: Tony Ventura, professor de IA na Fundação Dom Cabral, professor de tecnologia na PUCRS, certificação executiva em inovação na Harvard Kennedy School, criador do Curso de Transformação Digital do Ministério da Economia, mais de 1.500 palestras, nomeado entre os 5 melhores palestrantes de IA do mundo no AIBC Awards (Dubai).
+- Trabalhos no setor público: palestras no TRT da 23ª Região, Mato Grosso (dezembro de 2026), na Terracap, Distrito Federal (dezembro de 2025), e no Ministério da Indústria, Comércio Exterior e Serviços (abril de 2018); autor do conteúdo dos cursos on-line da Enap “Criatividade e Novas Tecnologias no Serviço Público” e “Novas Tecnologias para a Transformação Digital”.
 - Formatos: palestra; palestra e perguntas; palestra e workshop; online sob consulta.
 - Referência para planejamento: R$ 49.000, com até 50% de desconto para programas de governo e serviço público, sujeito a proposta. O valor final depende de data, cidade, formato, público, extras e gravação.
 - Contexto: 27% das prefeituras usaram IA em 12 meses, e 40% citam falta de pessoas capacitadas como motivo para não usar ([TIC Governo 2025, Cetic.br](https://cetic.br/media/pdf/analises/20260803083915_pt_br_tic_governo_2025_lan%C3%A7amento_imprensa_v3.pdf)).

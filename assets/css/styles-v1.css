@@ -1106,6 +1106,7 @@ cite { font-style: italic; }
 /* secoes fora da tela so sao montadas na primeira interacao (classe "inteiro", no script do head) */
 .js:not(.inteiro) main>.section[id]:not(#proposta):not(#investimento){content-visibility:auto;contain-intrinsic-size:auto 1100px}
 /* tom e grao ja vem prontos nas imagens: evita filtro calculado na CPU */
+.proof__evidence .h3{margin-bottom:1.25rem}
 .hero__media img{filter:none}
 .hero::after{background-image:url("../img/grao.webp")}
 @media(max-width:380px){.hero__title{font-size:16.4vw}}
