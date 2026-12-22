@@ -1058,11 +1058,11 @@ cite { font-style: italic; }
 
 
 /* Motion layer: subtle, performance-safe parallax/reveal. */
-[data-reveal]{opacity:.86;transform:translateY(18px);transition:opacity .72s ease,transform .72s cubic-bezier(.2,.7,.2,1)}
+[data-reveal]{opacity:1;transform:translateY(18px);transition:opacity .72s ease,transform .72s cubic-bezier(.2,.7,.2,1)}
 [data-reveal].is-visible{opacity:1;transform:translateY(0)}
 .stagger.is-visible > *{animation:stagger-in .72s cubic-bezier(.2,.7,.2,1) both}
 .stagger.is-visible > *:nth-child(1){animation-delay:.02s}.stagger.is-visible > *:nth-child(2){animation-delay:.08s}.stagger.is-visible > *:nth-child(3){animation-delay:.14s}.stagger.is-visible > *:nth-child(4){animation-delay:.20s}.stagger.is-visible > *:nth-child(5){animation-delay:.26s}.stagger.is-visible > *:nth-child(6){animation-delay:.32s}
-@keyframes stagger-in{from{opacity:.72;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes stagger-in{from{opacity:1;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 [data-parallax]{will-change:transform;transform:translate3d(0,var(--py,0px),0)}
 .motion-band{position:relative;overflow:clip}
 .motion-band::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,20%),rgba(255,106,26,.12),transparent 34%);opacity:.75;transform:translateY(calc(var(--section-p,0) * -12px));transition:opacity .2s ease}
